@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legendary World Cup Moments</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .section {
+            background: #fff;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #1e3c72;
+            border-bottom: 2px solid #2a5298;
+            padding-bottom: 10px;
+        }
+        h3 {
+            color: #e67e22;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        th {
+            background-color: #1e3c72;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .bonus-box {
+            background-color: #e8f4fd;
+            border-left: 5px solid #2980b9;
+            padding: 15px;
+            border-radius: 4px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>World Cup Chronicles</h1>
+        <p>The Greatest Moments and Iconic Match Balls</p>
+    </header>
+
+    <div class="container">
+
+        <div class="section">
+            <h2>The 3 Most Legendary World Cup Finals</h2>
+            
+            <h3>1. Qatar 2022: Argentina - France (3 - 3 / Argentina won on penalties)</h3>
+            <p>This might be the most dramatic, nerve-wracking, and flawless final football history has ever seen.</p>
+            <ul>
+                <li><strong>What Happened?</strong> Argentina, led by Messi, was leading 2-0 when Kylian Mbappé stepped up and scored twice in just 2 minutes to level the score at 2-2. The match ended 3-3 after extra time.</li>
+                <li><strong>The Turning Point:</strong> In the 120+3rd minute, Argentine goalkeeper Martínez made a crucial save with his leg against Kolo Muani's shot, followed by Messi lifting the trophy after the penalty shootout. It was just like a movie!</li>
+            </ul>
+
+            <h3>2. Mexico 1986: Argentina - West Germany (3 - 2)</h3>
+            <p>The most special era in football history, where Diego Maradona single-handedly dominated the tournament.</p>
+            <ul>
+                <li><strong>What Happened?</strong> Argentina took a 2-0 lead in the final, but the Germans didn't give up and brought the score to 2-2. Just when everyone thought the match was going to extra time, Maradona delivered a brilliant through ball in the 84th minute, which Burruchaga sent into the back of the net to make Argentina the champions.</li>
+            </ul>
+
+            <h3>3. Brazil 1950: Uruguay - Brazil (2 - 1)</h3>
+            <p>Although this is called a final, it was actually the last match of the group stage and went down in history as the <strong>"Maracanazo" (The Maracanã Blow)</strong>.</p>
+            <ul>
+                <li><strong>What Happened?</strong> The hosts, Brazil, only needed a draw to become champions. A staggering 200,000 Brazilians packed the Maracanã Stadium, and everyone had already started celebrating before the match even began. However, Uruguay came from behind to win 2-1. The massive silence that filled the stadium remains the most dramatic moment in football history.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Iconic Match Balls That Left a Mark</h2>
+            <p>World Cup balls are always special, but some are unforgettable due to their design and history:</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Year & Ball Name</th>
+                        <th>Features and Story</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1970 - Telstar</strong></td>
+                        <td>The ancestor of the classic black-and-white paneled football design. Since television was just starting to become widespread at the time, it was produced in these colors so the ball could be seen more clearly on black-and-white screens.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>1998 - Tricolore</strong></td>
+                        <td>The first colored ball in World Cup history. It featured the colors of the French flag (blue, white, red) and its design was highly praised.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2010 - Jabulani</strong></td>
+                        <td>Perhaps the most hated but most talked-about ball in football history! Goalkeepers protested, claiming the ball constantly changed direction in the air and moved almost "supernaturally." You probably remember those long-range rockets.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2022 - Al Rihla</strong></td>
+                        <td>One of the fastest-moving balls in the air. Thanks to the sensors inside, it sent data to the semi-automated offside system, making it a true marvel of technology.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="bonus-box">
+            <p>⚽ <strong>Bonus Info:</strong> Right now (June 2026), the <strong>2026 World Cup</strong>, jointly hosted by the USA, Canada, and Mexico, is underway! The official match ball of this tournament is an Adidas-designed ball that stands out with its sleek look. The final of this massive 104-match tournament will be played on July 19. Let's see if this final will also write its name among the "legends"!</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
